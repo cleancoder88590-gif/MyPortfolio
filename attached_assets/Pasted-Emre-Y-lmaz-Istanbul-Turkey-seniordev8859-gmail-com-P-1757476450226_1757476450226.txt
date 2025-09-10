@@ -1,0 +1,51 @@
+Emre Yılmaz
+Istanbul, Turkey • seniordev8859@gmail.com
+________________________________________
+Professional Summary
+I am a Full-Stack Blockchain Developer with over seven years of experience building decentralized applications (dApps), smart contracts, and blockchain-based solutions. I specialize in Ethereum, Solidity, Web3.js, and cloud infrastructure, with a focus on security, scalability, and performance. I have contributed to projects in DeFi, NFTs, gaming, and enterprise blockchain solutions. I work remotely and collaborate with international teams to deliver high-quality decentralized applications.
+________________________________________
+Professional Experience
+Bitkub – Bangkok, Thailand (Remote)
+Blockchain Developer | Jan 2021 – Dec 2023
+•	Developed and deployed smart contracts on the Bitkub Chain using Solidity and Hardhat.
+•	Built Web3.js and Ethers.js frontend applications for dApps with responsive UI.
+•	Implemented wallet integrations (MetaMask, WalletConnect) and token management features.
+•	Worked with Node.js backend systems to interact with blockchain networks and off-chain storage.
+•	Collaborated with international teams to define blockchain architecture and governance models.
+Galionex – Charleston, USA (Remote)
+Founder & Blockchain Strategist | Jan 2019 – Dec 2020
+•	Developed a cryptocurrency investment platform focused on algorithmic trading and portfolio optimization.
+•	Integrated DeFi protocols and blockchain-based transaction processing for transparency and security.
+•	Developed token contracts, staking mechanisms, and NFT marketplaces.
+•	Provided strategic guidance on blockchain solutions for global users.
+Upstream – Istanbul, Turkey
+Blockchain Developer | Jan 2018 – Dec 2018
+•	Developed blockchain-based loyalty and reward systems for telecom clients.
+•	Built smart contracts and integrated Ethereum-based token solutions.
+•	Assisted in backend Node.js APIs and React frontends for dApp dashboards.
+InnoTech – Istanbul, Turkey
+Full-Stack Blockchain Developer | Jan 2016 – Dec 2017
+•	Developed decentralized applications for supply chain tracking using Ethereum smart contracts.
+•	Integrated NFT-based asset management and tokenized inventory tracking.
+•	Implemented CI/CD pipelines and tested smart contracts for security and reliability.
+SDLC Corp – Istanbul, Turkey
+Blockchain Game Developer | Jul 2015 – Dec 2015
+•	Developed blockchain-based games integrating Ethereum smart contracts.
+•	Implemented NFT functionalities for in-game asset ownership and trading.
+•	Managed backend services and APIs to support high-performance applications.
+________________________________________
+Education
+B.S. in Computer Science – Boğaziçi University, Istanbul (2015)
+________________________________________
+Certifications
+•	Certified Ethereum Developer – ConsenSys Academy
+•	Blockchain Specialization – Coursera
+•	Solidity Smart Contract Developer Certification – Udemy
+________________________________________
+Technical Skills
+Blockchain & Smart Contracts: Ethereum, Solidity, Truffle, Hardhat, Web3.js, Ethers.js, NFT, DeFi, ERC20/ERC721/ERC1155 standards, IPFS, Filecoin
+Frontend: React.js, Angular, Vue.js, TypeScript, JavaScript, HTML5, CSS3
+Backend & DevOps: Node.js, REST APIs, GraphQL, AWS, Docker, GitHub Actions
+Databases: PostgreSQL, MongoDB, Redis
+Collaboration: Git, Jira, Confluence, Slack, Agile/Scrum methodologies
+
